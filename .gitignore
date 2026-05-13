@@ -1,0 +1,14 @@
+# Generated single-file build (regenerable from index.html + assets)
+the-boys-game.html
+
+# Local build/distribution archives
+*.zip
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local Claude config (server, hooks) — keep launch.json out
+.claude/
